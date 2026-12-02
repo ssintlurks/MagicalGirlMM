@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 292b59699a70ba54bb098b80dbf96dee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8831630962517331960
+    second: BALD WALK_0
+  - first:
+      213: 4120970914101548183
+    second: BALD WALK_1
+  - first:
+      213: -3006281504763569420
+    second: BALD WALK_2
+  - first:
+      213: 3342881708631680753
+    second: BALD WALK_3
+  - first:
+      213: 635452963449950248
+    second: BALD WALK_4
+  - first:
+      213: -6680711948026881815
+    second: BALD WALK_5
+  - first:
+      213: 8245172683339854354
+    second: BALD WALK_6
+  - first:
+      213: -316712310577232155
+    second: BALD WALK_7
+  - first:
+      213: -4173703956709762751
+    second: BALD WALK_8
+  - first:
+      213: 6942470580993379095
+    second: BALD WALK_9
+  - first:
+      213: 5867106937664913615
+    second: BALD WALK_10
+  - first:
+      213: 1191336640926873388
+    second: BALD WALK_11
+  - first:
+      213: 6277322063177721110
+    second: BALD WALK_12
+  - first:
+      213: 7873081503925462111
+    second: BALD WALK_13
+  - first:
+      213: 3346461238906289151
+    second: BALD WALK_14
+  - first:
+      213: 2177094661057176138
+    second: BALD WALK_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BALD WALK_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 204
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80030db7e6ebf6580800000000000000
+      internalID: -8831630962517331960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 204
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7945db86631a03930800000000000000
+      internalID: 4120970914101548183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 204
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa9dbd36ea8746d0800000000000000
+      internalID: -3006281504763569420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 204
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f66421e33d446e20800000000000000
+      internalID: 3342881708631680753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 140
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82057ed7a1591d800800000000000000
+      internalID: 635452963449950248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_5
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 140
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8562311e75943a0800000000000000
+      internalID: -6680711948026881815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_6
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 140
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212f936eedcbc6270800000000000000
+      internalID: 8245172683339854354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_7
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 140
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e60d00e4dfca9bf0800000000000000
+      internalID: -316712310577232155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 76
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1491ca65d560416c0800000000000000
+      internalID: -4173703956709762751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_9
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 76
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bc5bbe53c985060800000000000000
+      internalID: 6942470580993379095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_10
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 76
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc04fbeaca62c6150800000000000000
+      internalID: 5867106937664913615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 76
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c277a5aec5a788010800000000000000
+      internalID: 1191336640926873388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6152e6468278d1750800000000000000
+      internalID: 6277322063177721110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_13
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 12
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54ec291aedc24d60800000000000000
+      internalID: 7873081503925462111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_14
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 12
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb7f9734c4017e20800000000000000
+      internalID: 3346461238906289151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BALD WALK_15
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 12
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4266ba3f08963e10800000000000000
+      internalID: 2177094661057176138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BALD WALK_0: -8831630962517331960
+      BALD WALK_1: 4120970914101548183
+      BALD WALK_10: 5867106937664913615
+      BALD WALK_11: 1191336640926873388
+      BALD WALK_12: 6277322063177721110
+      BALD WALK_13: 7873081503925462111
+      BALD WALK_14: 3346461238906289151
+      BALD WALK_15: 2177094661057176138
+      BALD WALK_2: -3006281504763569420
+      BALD WALK_3: 3342881708631680753
+      BALD WALK_4: 635452963449950248
+      BALD WALK_5: -6680711948026881815
+      BALD WALK_6: 8245172683339854354
+      BALD WALK_7: -316712310577232155
+      BALD WALK_8: -4173703956709762751
+      BALD WALK_9: 6942470580993379095
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
